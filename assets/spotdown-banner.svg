@@ -1,0 +1,61 @@
+<svg width="1200" height="480" viewBox="0 0 1200 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="background" x1="68" y1="32" x2="1138" y2="448" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111827"/>
+      <stop offset="0.5" stop-color="#07140D"/>
+      <stop offset="1" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="313" y1="100" x2="885" y2="380" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1ED760"/>
+      <stop offset="1" stop-color="#22C55E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(594 238) rotate(90) scale(316 625)">
+      <stop stop-color="#1DB954" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#1DB954" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-80" y="-80" width="1360" height="640" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#FFFFFF" stroke-opacity="0.035"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="480" rx="34" fill="url(#background)"/>
+  <rect width="1200" height="480" rx="34" fill="url(#grid)"/>
+  <rect width="1200" height="480" rx="34" fill="url(#glow)"/>
+  <ellipse cx="604" cy="239" rx="320" ry="138" fill="#1DB954" fill-opacity="0.08" filter="url(#shadow)"/>
+
+  <g opacity="0.35">
+    <path d="M0 338C100 338 116 261 206 261C296 261 316 372 412 372C508 372 528 178 632 178C736 178 752 320 851 320C950 320 972 234 1200 234" stroke="#1ED760" stroke-width="2"/>
+    <path d="M0 355C106 355 126 299 213 299C300 299 327 395 417 395C507 395 531 207 636 207C741 207 761 344 855 344C949 344 977 263 1200 263" stroke="#1ED760" stroke-opacity="0.35"/>
+  </g>
+
+  <g transform="translate(118 128)">
+    <rect width="116" height="116" rx="30" fill="url(#accent)"/>
+    <path d="M32 71V45M50 84V32M68 75V41M86 91V25" stroke="#04150A" stroke-width="8" stroke-linecap="round"/>
+    <path d="M28 97H90" stroke="#04150A" stroke-opacity="0.45" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <text x="270" y="191" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="78" font-weight="800" letter-spacing="-3">SpotiDown</text>
+  <text x="274" y="242" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="500" letter-spacing="1">YOUR PLAYLISTS. YOUR FILES. YOUR MACHINE.</text>
+
+  <g transform="translate(274 285)">
+    <rect width="161" height="43" rx="21.5" fill="#1DB954" fill-opacity="0.13" stroke="#1ED760" stroke-opacity="0.45"/>
+    <circle cx="24" cy="21.5" r="5" fill="#1ED760"/>
+    <text x="39" y="28" fill="#D1FAE5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="600">LOCAL-FIRST</text>
+  </g>
+  <g transform="translate(450 285)">
+    <rect width="135" height="43" rx="21.5" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="21" y="28" fill="#CBD5E1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="600">192 KBPS</text>
+  </g>
+  <g transform="translate(600 285)">
+    <rect width="151" height="43" rx="21.5" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="21" y="28" fill="#CBD5E1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="600">WEB UI</text>
+  </g>
+
+  <circle cx="1090" cy="83" r="5" fill="#1ED760"/>
+  <circle cx="1118" cy="83" r="5" fill="#1ED760" fill-opacity="0.45"/>
+  <circle cx="1146" cy="83" r="5" fill="#1ED760" fill-opacity="0.18"/>
+</svg>
+

@@ -1,0 +1,33 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local credentials and caches
+.cache
+.cache-*
+.env
+.env.*
+!.env.example
+
+# Downloaded media
+downloads/
+*.mp3
+*.m4a
+*.webm
+*.part
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
